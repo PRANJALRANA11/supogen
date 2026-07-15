@@ -1,0 +1,14 @@
+.env
+git_ignored/
+*__pycache__/
+*.pyc
+*.pyo
+*.pyd
+__pypackages__/
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+*/copilot-instructions.md

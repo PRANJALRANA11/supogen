@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+httpx
+motor
+pydantic
+pydantic[email]
+PyJWT
+cryptography
+python-jose
+discord
+openai
+markdown-it-py
+firecrawl-py
